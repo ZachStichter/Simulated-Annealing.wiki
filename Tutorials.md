@@ -44,7 +44,7 @@ See the [IBM Naming Conventions](https://www.ibm.com/docs/en/aix/7.2?topic=files
 I have found it helpful to use python for much of my scripting. It is an object-oriented language and is widely used in developing websites and software, task automation, data analysis, and data visualization. Python is comparatively easy to learn, and is a highly transferrable skill, so I recommend using it!
 
 ## Version
-WKU Chronos is running Python 2.6 as of 02/13/2023.
+WKU Chronos is running Python 2.6 as of 04/31/2023.
 
 ## References
 Google will give you a number of python references for any question you might have. Stack Exchange is particularly helpful in finding problem-adjacent cases that may have a similar solution. Additionally, the [documentation](https://docs.python.org/2.7/) is extraordinarily helpful in providing answers. If you have any familiarity with coding at all, I would recommend beginning with the documentation and moving on from there.
